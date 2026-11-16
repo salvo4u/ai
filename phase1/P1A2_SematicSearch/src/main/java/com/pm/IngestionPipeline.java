@@ -1,4 +1,4 @@
-package com.pm;// IngestionPipeline.java
+package main.java.com.pm;// IngestionPipeline.java
 
 import dev.langchain4j.data.document.Document;
 import dev.langchain4j.data.document.Metadata;

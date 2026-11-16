@@ -5,6 +5,12 @@
     <content url="file://$MODULE_DIR$">
       <sourceFolder url="file://$MODULE_DIR$/P1A2_SematicSearch/src" isTestSource="false" />
       <sourceFolder url="file://$MODULE_DIR$/P1A3_RAGChatBot/src" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/phase1/P1A2_SematicSearch/src" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/phase1/P1A3_RAGChatBot/src" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/phase2/P2A1_TicketTriage/src" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/phase2/P2A2_ToolCallingAgent" isTestSource="false" />
+      <excludeFolder url="file://$MODULE_DIR$/phase2/P2A1_TicketTriage/.venv" />
+      <excludeFolder url="file://$MODULE_DIR$/phase2/P2A2_ToolCallingAgent/.venv" />
     </content>
     <orderEntry type="inheritedJdk" />
     <orderEntry type="sourceFolder" forTests="false" />
