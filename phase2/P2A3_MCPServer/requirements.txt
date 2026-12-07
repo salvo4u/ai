@@ -1,0 +1,4 @@
+# Server (HTTP transport) only. The client and the in-process demo need nothing
+# but the Python standard library.
+fastapi>=0.110
+uvicorn>=0.29
